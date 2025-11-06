@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Primer Microfrontend</title>
+    <link rel="stylesheet" href="styles/global.css">
+
+    <!-- Carga de módulos JavaScript de cada microfrontend -->
+    <script type="module" src="components/header-info/header-info.js"></script>
+    <script type="module" src="components/content-info/content-info.js"></script>
+    <script type="module" src="components/content2-info/content2-info.js"></script>
+    <script type="module" src="components/footer-info/footer-info.js"></script>
+</head>
+<body>
+    <!-- Integración de los Web Components -->
+    <header-info></header-info>
+
+    <main>
+        <content-info></content-info>
+        <content2-info></content2-info>
+    </main>
+
+    <footer-info></footer-info>
+</body>
+</html>
